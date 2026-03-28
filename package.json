@@ -6,7 +6,7 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon backend/server.js"
+    "start": "node init && nodemon backend/server.js"
   },
   "author": "Jeff James",
   "license": "ISC",
